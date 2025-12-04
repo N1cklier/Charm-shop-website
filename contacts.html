@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - Магазин "Шарм"</title>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images/interface/favicon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/interface/favicon.png" alt="Логотип Шарм" class="logo-img">
+                <h2>Шарм</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="about.html">О магазине</a></li>
+                <li><a href="contacts.html" class="active">Контакты</a></li>
+            </ul>
+            <button class="login-btn" onclick="openModal()">Войти</button>
+            <div class="burger-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="contacts-page">
+        <h1>Контакты</h1>
+        
+        <div class="contacts-grid">
+            <div class="contact-info">
+                <h2>Магазин "Шарм"</h2>
+                <div class="contact-item">
+                    <span class="contact-icon">📍</span>
+                    <span>г. Спас-Клепики, пл. Ленина, д. 19</span>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">📞</span>
+                    <span>+7(49142)2-60-69</span>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">✉️</span>
+                    <span>...@mail.ru</span>
+                </div>
+                
+                <div class="work-schedule">
+                    <h3>График работы</h3>
+                    <div class="schedule">
+                        <div class="schedule-item">
+                            <span>Пн-Пт:</span>
+                            <span>09:00–19:00</span>
+                        </div>
+                        <div class="schedule-item">
+                            <span>Суббота:</span>
+                            <span>09:00–18:00</span>
+                        </div>
+                        <div class="schedule-item">
+                            <span>Воскресенье:</span>
+                            <span>09:00–17:30</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="map-and-social">
+                <div class="map-container">
+                    <iframe 
+                        src="https://yandex.ru/map-widget/v1/?ll=40.174942%2C55.129608&mode=search&oid=1020700681&ol=biz&z=18.59" 
+                        width="100%" height="400" frameborder="1" allowfullscreen="true" loading="lazy" 
+                        title="Местоположение магазина Шарм">
+                    </iframe>
+                </div>
+                
+                <div class="social-links">
+                    <h3>Мы в социальных сетях</h3>
+                    <div class="social-item">
+                        <a href="https://vk.com/charmrzn" class="social-link vk">
+                            <span class="social-icon">📱</span>
+                            <div class="social-info">
+                                <h4>ВКонтакте</h4>
+                                <p>Следите за новинками и акциями</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="social-item">
+                        <a href="https://ru.wikipedia.org/wiki=Telegram" class="social-link telegram">
+                            <span class="social-icon">✈️</span>
+                            <div class="social-info">
+                                <h4>Telegram</h4>
+                                <p>Быстрые уведомления о скидках</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-main">
+                <div class="footer-info">
+                    <h3>Магазин "Шарм"</h3>
+                    <p class="footer-address">📍 г. Спас-Клепики, пл. Ленина, д. 19</p>
+                    <div class="work-hours">
+                        <div class="work-days">
+                            <span>Пн-Пт</span>
+                            <span>09:00 – 19:00</span>
+                        </div>
+                        <div class="work-days">
+                            <span>Суббота</span>
+                            <span>09:00 – 18:00</span>
+                        </div>
+                        <div class="work-days">
+                            <span>Воскресенье</span>
+                            <span>09:00 – 17:30</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-contacts">
+                    <h3>Контакты</h3>
+                    <p>📞 <a href="tel:+74914226069">+7(49142)2-60-69</a></p>
+                    <p>✉️ <a href="mailto:...@mail.ru">...@mail.ru</a></p>
+                    <div class="social-buttons">
+                        <a href="https://vk.com/charmrzn" class="social-btn">
+                            <img src="images/interface/vk.png" alt="ВКонтакте">
+                        </a>
+                        <a href="https://ru.wikipedia.org/wiki=Telegram" class="social-btn">
+                            <img src="images/interface/tg.png" alt="Telegram">
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Быстрые ссылки</h3>
+                    <a href="index.html">На главную</a>
+                    <a href="catalog.html">Каталог товаров</a>
+                    <a href="about.html">О магазине</a>
+                    <a href="contacts.html">Контакты</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2002-2025 Магазин "Шарм". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно входа -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Вход в аккаунт</h2>
+            <form class="login-form">
+                <div class="form-group">
+                    <label for="login">Телефон</label>
+                    <input type="tel" id="login" placeholder="+7 999 123-45-67" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Пароль</label>
+                    <input type="password" id="password" placeholder="Минимум 6 символов" required>
+                </div>
+                <button type="submit" class="login-submit">Войти</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
