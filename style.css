@@ -1799,7 +1799,7 @@ body {
 
 /* ========== АДАПТИВНОСТЬ ========== */
 @media (max-width: 768px) {
-        html, body {
+    html, body {
         overflow-x: hidden;
         position: relative;
     }
@@ -1869,6 +1869,38 @@ body {
     
     .main-container {
         grid-template-columns: 1fr;
+        overflow-x: hidden;
+    }
+
+    .products-section,
+    .gallery-section {
+        padding: 1.5rem;
+        margin-left: 0;
+        margin-right: 0;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .products-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        padding: 0;
+    }
+    
+    .sidebar {
+        margin: 1rem 0;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .new-article {
+        margin: 0.5rem 0;
+    }
+
+    .product-card {
+        margin: 0;
+        width: 100%;
+        box-sizing: border-box;
     }
     
     .mosaic-gallery {
@@ -1990,13 +2022,137 @@ body {
         gap: 2rem;
     }
     
+    .about-page {
+        width: 100vw;
+        max-width: 100vw;
+        overflow-x: hidden;
+        padding: 0.5rem;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    
+    .about-container {
+        width: 100%;
+        max-width: 100%;
+        padding: 0 0.5rem;
+        margin: 0 auto;
+        box-sizing: border-box;
+        overflow-x: hidden;
+    }
+    
     .about-content {
-        grid-template-columns: 1fr;
-        gap: 2rem;
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        max-width: 100%;
+        gap: 1.5rem;
+        box-sizing: border-box;
+        padding: 0;
+        margin: 0;
+    }
+    
+    .about-text {
+        width: 100%;
+        max-width: 100%;
+        padding: 0 0.5rem;
+        box-sizing: border-box;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+    }
+    
+    .about-text p {
+        width: 100%;
+        max-width: 100%;
+        word-break: break-word;
+        overflow-wrap: break-word;
+        hyphens: auto;
+        text-align: justify;
+        padding: 0;
+        margin: 0 0 1rem 0;
+    }
+    
+    .about-text h2 {
+        width: 100%;
+        max-width: 100%;
+        padding: 0 0.5rem;
+        margin: 1.5rem 0 1rem 0;
+        box-sizing: border-box;
+    }
+    
+    .about-text ul {
+        width: 100%;
+        max-width: 100%;
+        padding: 0 0.5rem 0 1.5rem;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    
+    .about-text li {
+        width: 100%;
+        max-width: 100%;
+        word-break: break-word;
+        margin-bottom: 0.5rem;
+    }
+    
+    .about-stats {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: nowrap;
+        width: 100%;
+        max-width: 100%;
+        padding: 0;
+        margin: 1rem 0;
+        gap: 1rem;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .stat-card {
+        width: 90%;
+        max-width: 300px;
+        min-width: 250px;
+        margin: 0.5rem auto;
+        padding: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        box-sizing: border-box;
+    }
+    
+    .stat-number {
+        font-size: 2.2rem;
+        margin-bottom: 0.5rem;
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+    
+    .stat-text {
+        font-size: 1rem;
+        text-align: center;
+        width: 100%;
+        display: block;
     }
 }
 
 @media (max-width: 480px) {
+    body, html {
+        max-width: 100vw;
+        overflow-x: hidden;
+        position: relative;
+    }
+    
+    .main-content {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .main-container {
+        padding: 0.5rem;
+    }
+
     .nav-container {
         padding: 1rem;
     }
@@ -2005,6 +2161,11 @@ body {
         padding: 6rem 1rem 3rem;
     }
     
+    .products-section,
+    .gallery-section {
+        padding: 1rem;
+    }
+
     .product-container {
         gap: 1.5rem;
     }
@@ -2081,8 +2242,40 @@ body {
         padding: 1rem;
     }
     
-    .stat-number {
+    .about-container h1 {
         font-size: 1.8rem;
+        padding: 0 0.5rem;
+        text-align: center;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .about-text p {
+        font-size: 0.95rem;
+        line-height: 1.5;
+    }
+    
+    .about-text li {
+        font-size: 0.95rem;
+    }
+    
+    .about-stats {
+        gap: 0.8rem;
+    }
+    
+    .stat-card {
+        width: 95%;
+        max-width: 280px;
+        min-width: auto;
+        padding: 1.2rem;
+        margin: 0.3rem auto;
+    }
+    
+    .stat-number {
+        font-size: 2rem;
+    }
+    
+    .stat-text {
+        font-size: 0.9rem;
     }
 }
-
