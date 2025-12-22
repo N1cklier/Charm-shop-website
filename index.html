@@ -253,7 +253,11 @@
                 </div>
                 <div class="form-group">
                     <label for="phone">Телефон</label>
-                    <input type="tel" id="phone" required>
+                    <input type="tel" id="phone" 
+                        pattern="\+?[0-9\s\-\(\)]+"
+                        title="+XXXXXXXXXXX"
+                        maxlength="20"
+                        required>
                 </div>
                 <div class="form-group full-width">
                     <label for="message">Напишите Ваше сообщение здесь</label>
